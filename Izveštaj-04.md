@@ -1,5 +1,5 @@
 ## Treći nedeljni izveštaj projekta "Zuma"
-## Udrađeno:
+## Urađeno:
 * Dodata pozina
 * Podešena lokacija objekata
 * Urađena putanja za ceo prvi nivo
