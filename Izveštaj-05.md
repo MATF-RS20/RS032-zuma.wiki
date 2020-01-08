@@ -4,4 +4,4 @@
 * Tačke putanje se čitaju iz datoteke.
 * Postavljena muzika u pozadini i dodati ostali zvučni efekti.
 * Računanje osvojenih poena i broja života.
-* Dodata slika crne rupe.
+* Dodata slika crne rupe i popravljena animacija kolizije sa crnom rupom.
