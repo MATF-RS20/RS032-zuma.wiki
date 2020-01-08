@@ -1,4 +1,4 @@
-## Treći nedeljni izveštaj projekta "Zuma"
+## Četvrti nedeljni izveštaj projekta "Zuma"
 ## Urađeno:
 * Dodata pozina
 * Podešena lokacija objekata
